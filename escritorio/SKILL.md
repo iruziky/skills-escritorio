@@ -10,7 +10,7 @@ atual a cada conversa nova.
 
 1. Use o servidor MCP `escritorio-virtual`. Ache a ferramenta de ler arquivo do Drive com
    `search_tools` e execute com `call_tool`.
-2. Leia o documento "Índice de skills": https://docs.google.com/document/d/1bdqmh2uDb2XIJ7MRcjfgHZBlNjcFoPH9cl6BpUD5XyM/edit
+2. Leia o documento "Índice de skills": https://docs.google.com/document/d/1i43unNGJqJdSjB5rW1HLpHrlBJ381i2Fpz9xttpUdSg/edit
 3. Escolha no índice a skill que serve para o pedido, leia o documento dela e siga o que ele diz.
 4. Se nenhuma servir, atenda o pedido normalmente.
 
